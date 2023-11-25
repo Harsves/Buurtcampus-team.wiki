@@ -1,0 +1,1 @@
+[Link naar gezamenlijke wiki](https://github.com/anoukbruinn/Buurtcampus-S-A/wiki)
